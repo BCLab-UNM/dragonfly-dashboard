@@ -30,6 +30,7 @@ import static com.fasterxml.jackson.annotation.JsonTypeInfo.As.*;
         @JsonSubTypes.Type(value = MissionStepSketch.class, name = "Sketch"),
         @JsonSubTypes.Type(value = MissionStepVerticalTransect.class, name = "VerticalTransect"),
         @JsonSubTypes.Type(value = MissionStepFlockStop.class, name = "FlockStop"),
+        @JsonSubTypes.Type(value = MissionStepZigzag.class, name = "Zigzag"),
 })
 public interface MissionStep {
     boolean appliesTo(String name);

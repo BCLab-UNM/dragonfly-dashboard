@@ -22,6 +22,7 @@ docker run -it \
     --env="XAUTHORITY=$XAUTH" \
     --volume="$XAUTH:$XAUTH" \
     --gpus all \
+    --env="NVIDIA_DRIVER_CAPABILITIES=all" \
     --network ros-net \
     --mount type=bind,source="$(pwd)"/missions,target=/workspace/missions \
     dragonfly-dashboard:latest
