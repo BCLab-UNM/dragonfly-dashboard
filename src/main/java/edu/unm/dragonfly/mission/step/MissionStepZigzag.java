@@ -29,6 +29,10 @@ public class MissionStepZigzag implements MissionStep {
         this.threshold = threshold;
     }
 
+    public String getDrone() {
+        return drone;
+    }
+
     public double getOffset() {
         return offset;
     }
