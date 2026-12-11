@@ -2,12 +2,12 @@ FROM ros:galactic-ros-base
 
 ENV NVIDIA_VISIBLE_DEVICES \
     ${NVIDIA_VISIBLE_DEVICES:-all}
-ENV NVIDIA_DRIVER_CAPABILITIES \
-    ${NVIDIA_DRIVER_CAPABILITIES:+$NVIDIA_DRIVER_CAPABILITIES,}graphics
+# libGLX_nvidia depends on libnvidia-gpucomp, which is only mounted with the compute capability
+ENV NVIDIA_DRIVER_CAPABILITIES all
 
 ENV DEBIAN_FRONTEND noninteractive
 ENV WORKSPACE /workspace
-ENV MAVEN_VERSION 3.9.5
+ENV MAVEN_VERSION 3.10.2
 
 # Install dependencies
 RUN apt-get -qq update

@@ -37,6 +37,7 @@ public class MissionStepDialogFactory {
             put(MissionStepType.CURTAIN, new CurtainCreator(drones, waypoints));
             put(MissionStepType.PUMP, new PumpCreator(drones));
             put(MissionStepType.SKETCH, new SketchCreator(drones));
+            put(MissionStepType.ZIGZAG, new ZigZagCreator(drones));
             put(MissionStepType.VERTICAL_TRANSECT, new VerticalTransectCreator(drones, waypoints));
         }};
 

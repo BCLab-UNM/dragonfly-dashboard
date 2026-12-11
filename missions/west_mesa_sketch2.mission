@@ -1,0 +1,108 @@
+{
+  "steps" : [ {
+    "@type" : "Start"
+  }, {
+    "@type" : "Takeoff",
+    "drones" : [ "dragonfly3", "dragonfly4" ],
+    "altitude" : 20.0
+  }, {
+    "@type" : "Waypoint",
+    "drone" : "dragonfly3",
+    "waypoint" : "df1.home"
+  }, {
+    "@type" : "Waypoint",
+    "drone" : "dragonfly4",
+    "waypoint" : "df2.home"
+  }, {
+    "@type" : "Semaphore",
+    "drones" : [ "dragonfly3", "dragonfly4" ],
+    "id" : "2c6fd712-2f64-4936-b399-99f4e927cf01"
+  }, {
+    "@type" : "Sketch",
+    "leader" : "dragonfly3",
+    "partner" : "dragonfly4",
+    "offset" : 10.0,
+    "lambdaValue" : 0.005,
+    "threshold" : 463.0
+  }, {
+    "@type" : "RTL",
+    "drones" : [ "dragonfly1", "dragonfly2" ]
+  } ],
+  "waypoints" : {
+    "df2.home" : {
+      "waypoint" : {
+        "longitude" : -106.779215,
+        "latitude" : 35.185214,
+        "altitude" : 22.0
+      },
+      "distanceThreshold" : 1.0
+    },
+    "df1.home" : {
+      "waypoint" : {
+        "longitude" : -106.779315,
+        "latitude" : 35.185214,
+        "altitude" : 20.0
+      },
+      "distanceThreshold" : 1.0
+    },
+    "plume2" : {
+      "waypoint" : {
+        "longitude" : -106.779515,
+        "latitude" : 35.187014,
+        "altitude" : 10.0
+      },
+      "distanceThreshold" : 1.0
+    },
+    "plume1" : {
+      "waypoint" : {
+        "longitude" : -106.780815,
+        "latitude" : 35.186814,
+        "altitude" : 10.0
+      },
+      "distanceThreshold" : 1.0
+    }
+  },
+  "boundaries" : {
+    "rtl boundary" : [ {
+      "longitude" : -106.779159776727,
+      "latitude" : 35.1846027354913,
+      "altitude" : 1539.1499254703522
+    }, {
+      "longitude" : -106.778097736479,
+      "latitude" : 35.1869899101007,
+      "altitude" : 1539.5353469671682
+    }, {
+      "longitude" : -106.782242371974,
+      "latitude" : 35.1881700823486,
+      "altitude" : 1537.2626972002909
+    }, {
+      "longitude" : -106.783201842068,
+      "latitude" : 35.1861013118059,
+      "altitude" : 1537.6989278336987
+    } ]
+  },
+  "plumes" : {
+    "plume2" : {
+      "source" : {
+        "latitude" : 35.187014,
+        "longitude" : -106.779515,
+        "relative_altitude" : 10.0
+      },
+      "q" : 50000.0,
+      "k" : 2.0,
+      "u" : 0.2,
+      "wind_direction" : -30.0
+    },
+    "plume1" : {
+      "source" : {
+        "latitude" : 35.186814,
+        "longitude" : -106.780815,
+        "relative_altitude" : 10.0
+      },
+      "q" : 80000.0,
+      "k" : 2.0,
+      "u" : 0.2,
+      "wind_direction" : -30.0
+    }
+  }
+}

@@ -22,7 +22,8 @@ public enum MissionStepType {
     PUMP(13, "Pump"),
     CALIBRATION(14, "Calibration"),
     SKETCH(15, "Sketch"),
-    VERTICAL_TRANSECT(16, "Vertical Transect");
+    VERTICAL_TRANSECT(16, "Vertical Transect"),
+    ZIGZAG(18, "Zig Zag");
 
     private final int mission_type;
     private final String name;
