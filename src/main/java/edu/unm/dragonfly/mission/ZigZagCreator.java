@@ -19,6 +19,7 @@ public class ZigZagCreator implements MissionStepCreator {
     private TextField offset;
     private TextField lambdaValue;
     private TextField threshold;
+    private TextField angleDegrees;
 
     public ZigZagCreator(List<String> drones) {
         this.droneSelection = new ComboBox<>(FXCollections.observableList(drones));
@@ -30,16 +31,19 @@ public class ZigZagCreator implements MissionStepCreator {
         offset = new TextField();
         threshold = new TextField();
         lambdaValue = new TextField();
+        angleDegrees = new TextField();
 
         offset.setText("10");
         threshold.setText("425");
         lambdaValue.setText("0.1");
+        angleDegrees.setText(Double.toString(MissionStepZigzag.DEFAULT_ANGLE_DEGREES));
 
         GridUtil.builder(grid).increment()
                 .add("Drone:", droneSelection)
                 .add("ε offset:", offset)
                 .add("lambda:", lambdaValue)
-                .add("Threshold:", threshold);
+                .add("Threshold:", threshold)
+                .add("Angle (°):", angleDegrees);
     }
 
     @Override
@@ -47,6 +51,7 @@ public class ZigZagCreator implements MissionStepCreator {
         return new MissionStepZigzag(droneSelection.getSelectionModel().getSelectedItem(),
                 Double.parseDouble(offset.getText()),
                 Double.parseDouble(lambdaValue.getText()),
-                Double.parseDouble(threshold.getText()));
+                Double.parseDouble(threshold.getText()),
+                Double.parseDouble(angleDegrees.getText()));
     }
 }

@@ -13,20 +13,30 @@ import java.util.Objects;
  */
 public class MissionStepZigzag implements MissionStep {
 
+    public static final double DEFAULT_ANGLE_DEGREES = 30;
+
     private final String drone;
     private final double offset;
     private final double lambdaValue;
     private final double threshold;
+    private final double angleDegrees;
 
     @JsonCreator
     public MissionStepZigzag(@JsonProperty("drone") String drone,
                              @JsonProperty("offset") double offset,
                              @JsonProperty("lambdaValue") double lambdaValue,
-                             @JsonProperty("threshold") double threshold) {
+                             @JsonProperty("threshold") double threshold,
+                             @JsonProperty("angleDegrees") Double angleDegrees) {
         this.drone = drone;
         this.offset = offset;
         this.lambdaValue = lambdaValue;
         this.threshold = threshold;
+        if (angleDegrees == null) {
+            System.out.println("Zigzag step for " + drone + " has no angleDegrees, using " + DEFAULT_ANGLE_DEGREES);
+            this.angleDegrees = DEFAULT_ANGLE_DEGREES;
+        } else {
+            this.angleDegrees = angleDegrees;
+        }
     }
 
     public String getDrone() {
@@ -43,6 +53,10 @@ public class MissionStepZigzag implements MissionStep {
 
     public double getLambdaValue() {
         return lambdaValue;
+    }
+
+    public double getAngleDegrees() {
+        return angleDegrees;
     }
 
     @Override
@@ -65,6 +79,7 @@ public class MissionStepZigzag implements MissionStep {
         data.put("offset", offset);
         data.put("lambda_value", lambdaValue);
         data.put("threshold", threshold);
+        data.put("angle_degrees", angleDegrees);
 
         return zigzag;
     }
@@ -75,7 +90,7 @@ public class MissionStepZigzag implements MissionStep {
         if (o == null || getClass() != o.getClass()) return false;
 
         MissionStepZigzag that = (MissionStepZigzag) o;
-        return Double.compare(offset, that.offset) == 0 && Double.compare(lambdaValue, that.lambdaValue) == 0 && Double.compare(threshold, that.threshold) == 0 && Objects.equals(drone, that.drone);
+        return Double.compare(offset, that.offset) == 0 && Double.compare(lambdaValue, that.lambdaValue) == 0 && Double.compare(threshold, that.threshold) == 0 && Double.compare(angleDegrees, that.angleDegrees) == 0 && Objects.equals(drone, that.drone);
     }
 
     @Override
@@ -84,6 +99,7 @@ public class MissionStepZigzag implements MissionStep {
         result = 31 * result + Double.hashCode(offset);
         result = 31 * result + Double.hashCode(lambdaValue);
         result = 31 * result + Double.hashCode(threshold);
+        result = 31 * result + Double.hashCode(angleDegrees);
         return result;
     }
 
@@ -94,6 +110,7 @@ public class MissionStepZigzag implements MissionStep {
                 ", offset=" + offset +
                 ", lambdaValue=" + lambdaValue +
                 ", threshold=" + threshold +
+                ", angleDegrees=" + angleDegrees +
                 '}';
     }
 }
