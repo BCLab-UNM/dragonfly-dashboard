@@ -23,7 +23,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -38,7 +39,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -53,7 +55,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -68,7 +71,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -83,7 +87,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -98,7 +103,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -113,7 +119,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -128,7 +135,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -143,7 +151,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -158,7 +167,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -173,7 +183,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -188,7 +199,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -203,7 +215,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -218,7 +231,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -233,7 +247,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -248,7 +263,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -263,7 +279,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -278,7 +295,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -293,7 +311,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -308,7 +327,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -323,7 +343,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -338,7 +359,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -353,7 +375,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -368,7 +391,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -383,7 +407,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -398,7 +423,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -413,7 +439,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -428,7 +455,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -443,7 +471,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "Waypoint",
@@ -458,7 +487,8 @@
       "drone": "dragonfly1",
       "offset": 10.0,
       "lambdaValue": 0.005,
-      "threshold": 463.0
+      "threshold": 463.0,
+      "angleDegrees": 30.0
     },
     {
       "@type": "RTL",
